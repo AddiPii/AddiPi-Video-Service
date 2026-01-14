@@ -8,6 +8,8 @@ const PORT = process.env.CAMERA_PORT || 3003;
 
 app.use(cors());
 
+app.use(express.json());
+
 app.get('/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });
 });
