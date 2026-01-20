@@ -332,8 +332,8 @@ CMD ["npm", "start"]
 Build and run:
 
 ```bash
-docker build -t addipi-video-service .
-docker run -p 3003:3003 -e CAMERA_PORT=3003 addipi-video-service
+docker build -t addipi/video-service .
+docker run -p 3003:3003 -e CAMERA_PORT=3003 addipi/video-service
 ```
 
 ### Traditional Server (Linux/Raspberry Pi)

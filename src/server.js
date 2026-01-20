@@ -28,6 +28,5 @@ app.get('/camera-url', (req, res) => {
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Camera proxy server running on port ${PORT}`);
-  console.log(`Stream URL: http://localhost:${PORT}/camera/stream`);
-  console.log(`Snapshot URL: http://localhost:${PORT}/camera/snapshot`);
+  console.log(`Stream URL: http://localhost:${PORT}/camera-url`);
 });
